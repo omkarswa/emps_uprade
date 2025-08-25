@@ -1,0 +1,122 @@
+[
+  {
+    "_id": 1,
+    "name": "Giyu Tomioo",
+    "email": "giyu.tomio@example.com",
+    "phone": "9001002000",
+    "department": "Water Department",
+    "role": "Water Hashira",
+    "status": "On Leave",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 2,
+    "name": "Kyojuro Rengoku",
+    "email": "kyojuro.rengoku@example.com",
+    "phone": "9001002001",
+    "department": "Flame Division",
+    "role": "Flame Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 3,
+    "name": "Shinobu Kocho",
+    "email": "shinobu.kocho@example.com",
+    "phone": "9001002002",
+    "department": "Insect Division",
+    "role": "Insect Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 4,
+    "name": "Tengen Uzui",
+    "email": "tengen.uzui@example.com",
+    "phone": "9001002003",
+    "department": "Sound Division",
+    "role": "Sound Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 5,
+    "name": "Mitsuri Kanroji",
+    "email": "mitsuri.kanroji@example.com",
+    "phone": "9001002004",
+    "department": "Love Division",
+    "role": "Love Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 6,
+    "name": "Sanemi Shinazugawa",
+    "email": "sanemi.shinazugawa@example.com",
+    "phone": "9001002005",
+    "department": "Wind Division",
+    "role": "Wind Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 7,
+    "name": "Gyomei Himejima",
+    "email": "gyomei.himejima@example.com",
+    "phone": "9001002006",
+    "department": "Stone Division",
+    "role": "Stone Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 8,
+    "name": "Obanai Iguro",
+    "email": "obanai.iguro@example.com",
+    "phone": "9001002007",
+    "department": "Serpent Division",
+    "role": "Serpent Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 9,
+    "name": "Muichiro Tokito",
+    "email": "muichiro.tokito@example.com",
+    "phone": "9001002008",
+    "department": "Mist Division",
+    "role": "Mist Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  },
+  {
+    "_id": 10,
+    "name": "Kanao Tsuyuri",
+    "email": "kanao.tsuyuri@example.com",
+    "phone": "9001002009",
+    "department": "Flower Division",
+    "role": "Flower Hashira",
+    "status": "Active",
+    "isClockedIn": false,
+    "totalHoursWorked": 0,
+    "team": []
+  }
+]
